@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://tigerapp-db743.web.app/$1"
+    }
+  ]
+}
